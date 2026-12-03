@@ -1,0 +1,30 @@
+{
+  "name": "vuoropelastus",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "tsc -b && vite build",
+    "test": "node --experimental-strip-types --test tests/*.test.mjs && vitest run tests/workflow.test.tsx",
+    "format": "prettier --write src tests package.json index.html",
+    "format:check": "prettier --check src tests package.json index.html"
+  },
+  "dependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "typescript": "^5.7.0",
+    "vite": "^6.0.0"
+  },
+  "devDependencies": {
+    "@testing-library/jest-dom": "^6.9.1",
+    "@testing-library/react": "^16.3.3",
+    "@testing-library/user-event": "^14.6.14",
+    "jsdom": "^26.1.0",
+    "prettier": "^3.10.1",
+    "vitest": "^5.1.2"
+  }
+}
